@@ -23,7 +23,7 @@ FileWriteLine($hFile, @TAB & "<version>" & $version & "</version>" & @CRLF)
 FileWriteLine($hFile, @TAB & "<hosts>" & @CRLF & @TAB & @TAB & "<host name=""sidebar"">" & @CRLF)
 FileWriteLine($hFile, @TAB & @TAB & "<base type=""HTML"" apiVersion=""1.0.0"" src=""" & $page & """ />" & @CRLF)
 FileWriteLine($hFile, @TAB & @TAB & "<permissions>full</permissions>" & @CRLF)
-FileWriteLine($hFile, @TAB & @TAB & "<platform minPlatformVersion=""0.3"" />" & @CRLF)
+FileWriteLine($hFile, @TAB & @TAB & "<platform minPlatformVersion=""1.0"" />" & @CRLF)
 FileWriteLine($hFile, @TAB & @TAB & "</host>" & @CRLF & @TAB & "</hosts>" & @CRLF & "</gadget>" & @CRLF)
 FileClose($hFile)
 
